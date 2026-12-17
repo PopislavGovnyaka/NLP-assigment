@@ -53,3 +53,5 @@ submission/
     tests_section7.log
     tests_section9.log
 ```
+
+Файлы pretrained.pt и sft.pt можно скачать из [Goodle Disc](https://drive.google.com/drive/folders/1OUVeTOzI0gid2HVsb8psxIiSoDr3NOJw?usp=sharing)
