@@ -1,0 +1,29 @@
+{
+  "profile": "main",
+  "seed": 20261119,
+  "split_ratios": [
+    0.98,
+    0.01,
+    0.01
+  ],
+  "source_record_limit": 5000,
+  "max_pretrain_stories": 200000,
+  "max_sft_stories": 30000,
+  "bpe_train_stories": null,
+  "bpe_train_bytes": 5000000,
+  "sgns_train_stories": null,
+  "sgns_positive_pairs": 1000000,
+  "vocab_size": 4096,
+  "context_length": 256,
+  "d_model": 256,
+  "n_layers": 6,
+  "n_heads": 8,
+  "d_ff": 1024,
+  "batch_size": 8,
+  "pretrain_steps": null,
+  "sft_steps": null,
+  "pretrain_target_tokens": 100000000,
+  "sft_target_tokens": 10000000,
+  "pretrain_lr": 0.0003,
+  "sft_lr": 0.0001
+}

@@ -1,0 +1,27 @@
+{
+  "seed": 20261119,
+  "ratios": [
+    0.98,
+    0.01,
+    0.01
+  ],
+  "errors": {
+    "tinystories": {},
+    "instruct": {
+      "bad_words": 1508
+    }
+  },
+  "counts": {
+    "tinystories|train": 4905,
+    "tinystories|validation": 47,
+    "tinystories|test": 48,
+    "instruct|train": 3417,
+    "instruct|test": 38,
+    "instruct|validation": 37
+  },
+  "total_records": 8492,
+  "unique_story_ids": 8492,
+  "stories_with_multiple_records": 0,
+  "stories_in_both_corpora": 0,
+  "leaks": 0
+}

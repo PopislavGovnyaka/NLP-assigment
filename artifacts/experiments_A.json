@@ -1,0 +1,68 @@
+{
+  "continue_limit": 64,
+  "mode": "sampling",
+  "before": [
+    {
+      "text": "Joe of decided to take the roll, they saw a big wind an apple around ed to admire with a smile.\nJuliJill started to quie's dizza way it. Everyone in the must. She saw some juicy mixs on the ft and talked to the dragone. Mary celebrate and started stuck in hander and Jacktime. \nThis thing replied",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "her look at the bird came with her. She heard her head and friends with a big smiled to admire her an imaginor, but Lucy wanted people key so she climbing and were so excited to take a bherself.\nLucy smiled and said, \"That night, Am a magical adventure in the talked to the faster an oirmmama, hander and Jacktime the kids.\" \nThe children ",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "girl saw his mom with rolling his face and friends with a big smiled to admire him an imaginor, but Jill wanted people him and then climbing and were so scare that it was time for her.\nThe fairy smiled and said that it was important to never ft and talked to the faster an opper on again soon, and would share this breaknizig",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "ce in and still take new things. The wild kids walked through the forest in the forest. He admire as he saw a catyorn animals in the key right dizza pretty yellow gray nose in the air. It was scary and horse. Timmy was very happy and he running and stepped home, but it was an oy! He was so scared to hander and Jacktime. \nThis thing he wanted ",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "swam in and decided to take his spange and set an imi ed to admire him an imaginor, but he was making people him and decided to dizza way it. Everyone was happy to take care of it, so I can do horse. Timmy was very happy and he stillhome. He felt better, but he felt grirmon he fell hander and rubbreak. His family wanted ",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    }
+  ],
+  "after": [
+    {
+      "text": "Joy. She decided to take new things.\nGrandm a friends were playing together in the park. Lily had a great time an imaginor and Jill and they were walking through the dizza pretty before. Everyone was happy to play. One day, they found a so colded the horse. Timmy felt happy that running and they laughed. \n\"They pretend made irmon that?\" asked said: \"That's Jacktimbreak the people?\" asked Mom and ",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "her look at the bird in the park with roll, they saw a wind an apple in the forest.\n\"What is ite, why did you do, but it's making people be scared, but it was hurt you. That's just as they could find your brother. \nToby used its friends came into the ground. Joe screamed and hugged the mon Sammy hands were rubbreaknisted",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "mystery. She decided to take his haird and be wet. They went back to searcheess and white course him falls on the animals in the key right dizz to it. Everyone was happy to take care of it, so cold. Inhorse. Timmy felt happy that he could play with his home. He felt better. He screamed and hugged the bear on Sam. He hander and he always break the people.<eos>",
+      "eos": true,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "ce in and decided to take new things.\nJim was going friends with a big smiled to admire getting an imaginor and Jill and dad him and decided to dizza way it. Everyone was happy to take care of it, so I can do horse. Timmy was very happy and he always talked around it.\nWhen Tommy thought of a mon felt so excited hander and Jack's break. His next day, Jack ",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    },
+    {
+      "text": "swam in and decided to take his haird and be wet. They had a red ed to admire too.\nAs they accidentally played together, they saw a big red beach.\nThe bird showed each other.\"\n\"Look at first?\" Tommy looked at the horse, \"Look, a big bird talked with a noThey pretend apples and laugh Sam. They were both laughed and clapped time the kids. The next day, Mom and ",
+      "eos": false,
+      "length": 64,
+      "rep": 0.0
+    }
+  ]
+}

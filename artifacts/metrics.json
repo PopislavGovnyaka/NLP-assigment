@@ -1,0 +1,178 @@
+{
+  "validation_token_limit": 202,
+  "test_requests": 20,
+  "summary": {
+    "pretrained": {
+      "greedy": {
+        "n": 20,
+        "all_three": 0.0,
+        "word_recall": 0.016666666666666666,
+        "eos_rate": 0.7,
+        "limit_rate": 0.3,
+        "mean_length": 138.6,
+        "mean_rep": 0.37868742316952486,
+        "mean_seconds": 26.60998654499708
+      },
+      "sampling": {
+        "per_seed": [
+          {
+            "n": 20,
+            "all_three": 0.0,
+            "word_recall": 0.016666666666666666,
+            "eos_rate": 1.0,
+            "limit_rate": 0.0,
+            "mean_length": 112.8,
+            "mean_rep": 0.005506687385240317,
+            "mean_seconds": 12.890006144995278
+          },
+          {
+            "n": 20,
+            "all_three": 0.0,
+            "word_recall": 0.016666666666666666,
+            "eos_rate": 1.0,
+            "limit_rate": 0.0,
+            "mean_length": 106.75,
+            "mean_rep": 0.0003597122302158251,
+            "mean_seconds": 11.26250441000011
+          },
+          {
+            "n": 20,
+            "all_three": 0.0,
+            "word_recall": 0.016666666666666666,
+            "eos_rate": 1.0,
+            "limit_rate": 0.0,
+            "mean_length": 101.8,
+            "mean_rep": 0.0008130081300812997,
+            "mean_seconds": 10.510283214999072
+          }
+        ],
+        "mean": {
+          "n": 20,
+          "all_three": 0.0,
+          "word_recall": 0.016666666666666666,
+          "eos_rate": 1.0,
+          "limit_rate": 0.0,
+          "mean_length": 107.11666666666666,
+          "mean_rep": 0.0022264692485124806,
+          "mean_seconds": 11.554264589998153
+        },
+        "min": {
+          "n": 20,
+          "all_three": 0.0,
+          "word_recall": 0.016666666666666666,
+          "eos_rate": 1.0,
+          "limit_rate": 0.0,
+          "mean_length": 101.8,
+          "mean_rep": 0.0003597122302158251,
+          "mean_seconds": 10.510283214999072
+        },
+        "max": {
+          "n": 20,
+          "all_three": 0.0,
+          "word_recall": 0.016666666666666666,
+          "eos_rate": 1.0,
+          "limit_rate": 0.0,
+          "mean_length": 112.8,
+          "mean_rep": 0.005506687385240317,
+          "mean_seconds": 12.890006144995278
+        }
+      },
+      "beam_search": {
+        "n": 20,
+        "all_three": 0.0,
+        "word_recall": 0.0,
+        "eos_rate": 0.5,
+        "limit_rate": 0.5,
+        "mean_length": 161.35,
+        "mean_rep": 0.1882734197494536,
+        "mean_seconds": 124.2758040700035
+      }
+    },
+    "sft": {
+      "greedy": {
+        "n": 20,
+        "all_three": 0.0,
+        "word_recall": 0.016666666666666666,
+        "eos_rate": 0.65,
+        "limit_rate": 0.35,
+        "mean_length": 159.05,
+        "mean_rep": 0.48625038846154445,
+        "mean_seconds": 14.741970329999457
+      },
+      "sampling": {
+        "per_seed": [
+          {
+            "n": 20,
+            "all_three": 0.0,
+            "word_recall": 0.016666666666666666,
+            "eos_rate": 1.0,
+            "limit_rate": 0.0,
+            "mean_length": 114.9,
+            "mean_rep": 0.004070290721308612,
+            "mean_seconds": 8.97054089000012
+          },
+          {
+            "n": 20,
+            "all_three": 0.0,
+            "word_recall": 0.0,
+            "eos_rate": 1.0,
+            "limit_rate": 0.0,
+            "mean_length": 147.3,
+            "mean_rep": 0.008490915938207905,
+            "mean_seconds": 13.012484414999198
+          },
+          {
+            "n": 20,
+            "all_three": 0.0,
+            "word_recall": 0.0,
+            "eos_rate": 1.0,
+            "limit_rate": 0.0,
+            "mean_length": 103.7,
+            "mean_rep": 0.0012144210020945123,
+            "mean_seconds": 11.068542390000948
+          }
+        ],
+        "mean": {
+          "n": 20,
+          "all_three": 0.0,
+          "word_recall": 0.005555555555555556,
+          "eos_rate": 1.0,
+          "limit_rate": 0.0,
+          "mean_length": 121.96666666666667,
+          "mean_rep": 0.0045918758872036764,
+          "mean_seconds": 11.017189231666755
+        },
+        "min": {
+          "n": 20,
+          "all_three": 0.0,
+          "word_recall": 0.0,
+          "eos_rate": 1.0,
+          "limit_rate": 0.0,
+          "mean_length": 103.7,
+          "mean_rep": 0.0012144210020945123,
+          "mean_seconds": 8.97054089000012
+        },
+        "max": {
+          "n": 20,
+          "all_three": 0.0,
+          "word_recall": 0.016666666666666666,
+          "eos_rate": 1.0,
+          "limit_rate": 0.0,
+          "mean_length": 147.3,
+          "mean_rep": 0.008490915938207905,
+          "mean_seconds": 13.012484414999198
+        }
+      },
+      "beam_search": {
+        "n": 20,
+        "all_three": 0.0,
+        "word_recall": 0.016666666666666666,
+        "eos_rate": 0.9,
+        "limit_rate": 0.1,
+        "mean_length": 111.25,
+        "mean_rep": 0.3414411602063784,
+        "mean_seconds": 124.47228311500221
+      }
+    }
+  }
+}

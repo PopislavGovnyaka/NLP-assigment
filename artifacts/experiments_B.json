@@ -1,0 +1,373 @@
+{
+  "fast_limit": 64,
+  "chosen_mode": "sampling",
+  "reason": "mean_seconds",
+  "criteria": [
+    "ended_eos",
+    "all_words",
+    "mean_seconds"
+  ],
+  "summary": {
+    "greedy": {
+      "n": 5,
+      "all_words": 0.0,
+      "ended_eos": 0.0,
+      "stopped_limit": 1.0,
+      "mean_length": 64.0,
+      "mean_rep": 0.20952380952380953,
+      "mean_seconds": 5.758085480000591
+    },
+    "sampling": {
+      "n": 5,
+      "all_words": 0.0,
+      "ended_eos": 0.0,
+      "stopped_limit": 1.0,
+      "mean_length": 64.0,
+      "mean_rep": 0.0031746031746031854,
+      "mean_seconds": 4.612146200001007
+    },
+    "beam": {
+      "n": 5,
+      "all_words": 0.0,
+      "ended_eos": 0.0,
+      "stopped_limit": 1.0,
+      "mean_length": 64.0,
+      "mean_rep": 0.34285714285714286,
+      "mean_seconds": 21.858415879996027
+    }
+  },
+  "sampling_seeds": {
+    "11": {
+      "summary": {
+        "n": 5,
+        "all_words": 0.0,
+        "ended_eos": 0.0,
+        "stopped_limit": 1.0,
+        "mean_length": 64.0,
+        "mean_rep": 0.0,
+        "mean_seconds": 9.306863020005403
+      },
+      "evals": [
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 10.920770500000799,
+          "text": "Once upon a time, there was a little little boy named Tim loved to run and swim in a hill. Tim was very sad and hugged the tree. Tim didn't can hurt him. \nTim found a little rabbit named Fluffy and Tim enjoyed him on the seal into the water.\nAs they walks went to lo! Tim went to kite back. Tim and he started to move as small, for Elly on the nidit had spe' home"
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 11.065437299985206,
+          "text": "Once upon a time, there was a little little boy named Tim loved to run and swim in a house friends.\nOne night, Tim found a big sand to find one outside in the pond and gave it to the bottome. All his house was talking and into the water.\nAs they walks went to locked into the class b. Tim and she felt itch. Suddenly, a big tree. The ed and said, \"Elly misnidit had spe' home"
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 8.414304300007643,
+          "text": "Once upon a time, there was a little little boy named Tim loved to run and swim in a house friends.\nOne night, Tim found a big bird under the tree to find blocks. Timmy wanted to organize, but he didn't know what he was getting ready to severs. He asked his friends and scalploped the claps, and a crostitch. Suddenly, a big tree. The ed and said, \"Elly. I don't give my tiny to ' home"
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 7.809762300021248,
+          "text": "Once upon a time, there was a little little boy named Tim loved to run and admire with his friends.\nOne night, Sam went for a walk in the woods, one outside looking blocks. Timmy wanted to run faster and fast, and he could, but he knew he was ready because he had a bafter a few minutes, so he lo! Tim went to kite until he saw a big, crostitch. Suddenly, a big tree. The ed and said, \"Elly misnidit had spe' home"
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 8.32404070001212,
+          "text": "Once upon a time, there was a little little boy named Tim loved to run and swim in a hill. Tim was very sad and hugged the tree. Tim didn't have a shelfly. “Yes, I can use the rock on the ground!”\nBut then, he was done, they thought it was a purple ok, giving uplo! Tim was happy to kite every day. His friends say, \"Pinkitchen. We are for Elly misnidit had things that to ' home"
+        }
+      ]
+    },
+    "22": {
+      "summary": {
+        "n": 5,
+        "all_words": 0.0,
+        "ended_eos": 0.0,
+        "stopped_limit": 1.0,
+        "mean_length": 64.0,
+        "mean_rep": 0.0031746031746031854,
+        "mean_seconds": 8.714271200000075
+      },
+      "evals": [
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 10.369784299982712,
+          "text": "Once upon a time, there was a little girl named Lily. One day, Lily's mom said no. When they arrived home, Lily saw a big cartwo building and said it was too upset. Lily went to find some yummy food. \nLily saw that Lily's mommy said, \"Sure, let's forget because it was something wrong!\" Lily took trouble. Timmy started pick the cookies and made a store and wanted to racet and shine she wanted s again. \nLater that day, Lily and her mom came "
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 6.716063900006702,
+          "text": "Once upon a time, there was a little girl named Lily. One day, Lily's mom said no. When they arrived home, Lily saw a big cartwo building and said it was too upset. Lily went to find some yummy food. \nLily saw that Lily's mommy said, \"Sure, let's forget because it was something wrong!\" Lily took trouble. Timmy started picking cookies and made a store and wanted to race. As they saw a little girl way to dance again. \"Lily, sweetie!\" he "
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 8.651876300020376,
+          "text": "Once upon a time, there was a little girl named Lily. One day, Lily's mom said no. When they arrived home, Lily saw a big cartwo building and said it was too upset. Lily went to find some yummy food. \nLily lovarm and said, \"Sure, let's forget because it was something big and delicious!\"\nLily started moved. But she was a beautiful hetten f. Lily and Lily was feeling kind and didn't know how she was different. She was very sad and "
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.015873015873015928,
+          "seconds": 8.669779299991205,
+          "text": "Once upon a time, there was a little girl named Lily's mom asked her mom to some dance. Tom went to her bears. One day, two friend, Lily. They saw many animals and pan. They started to hide the sun with the towers and cars. One day, Molly saw something looking. It was a small red trouble! Anna saw them. \"Where was a snake under her show\".\nThe polis see a green car. Oh no! Anna "
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 9.163852199999383,
+          "text": "Once upon a time, there was a little girl named Lily. One day, Lily's mom said no. When they arrived home, Lily saw a big cartwo building and said it was too upset. Lily went to find some yummy food. \nLily lovarm and said, \"Sure, let's forget because it was something big and delicious!\"\nLily started moved. But she was a beautiful hetten f. Lily and she wanted s again. \nLater that day, Lily and her mom came "
+        }
+      ]
+    },
+    "33": {
+      "summary": {
+        "n": 5,
+        "all_words": 0.0,
+        "ended_eos": 0.2,
+        "stopped_limit": 0.8,
+        "mean_length": 63.4,
+        "mean_rep": 0.0,
+        "mean_seconds": 8.470110739994562
+      },
+      "evals": [
+        {
+          "all_words": false,
+          "ended_eos": true,
+          "stopped_limit": false,
+          "length": 61,
+          "rep_ratio": 0.0,
+          "seconds": 8.425081900000805,
+          "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to watch the other kids. He liked to play with the chicken to the tunate and best friend. She would gain.\nOne day, Timmy went outside to play. So, Timmy saw a man walking through the street. The monk. He would dow smiled. After it was fun again. Timmy had to play together! Max played all day. Tim was and the moral of the story is to give up and dance again.<eos>"
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 8.57721279998077,
+          "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to watch the other kids. He liked to play with the chicken played with his friend, a best friend. She was so excited to gain.\nOne day, Timmy's path hero Sue were out his mum. Sara wanted to see what was holding the warm bike and said, \"Let's sin.\" Tim and Sue showed Max the slide. They were very and the moral of the story is to give up and hugged the toy car. He said, \"Wate, watch "
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 8.05265149998013,
+          "text": "Once upon a time, there was a little boy named Timmy. Timmy sarrived Timmy's mom said that the cat wanted to chicken to the tunate and best friend. She was so excited to gain.\nOne day, Timmy path hero on a cool nap. Inside the ch! Max was holding the warm bike and he sins, Lily.\nBut then, a big kite was excited and saw that it was and the moral of the story is to give up. \nEventually, they couldn't dow "
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 10.313437700009672,
+          "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to watch the other kids. He wanted to play with the chicken to the tunate and best friend. She was so excited to gain.\nOne day, Timmy went outside to played and play. Timmy smiled and said, \"I have fun! Do you want to play!\"\nBut Timmy was surprised. He said, \"I was nice to sin.\" His mom still couldn't find that he could take out the whole and the moral of the story is to give up. \nFrom that day on, Lily made sure to watch the people as"
+        },
+        {
+          "all_words": false,
+          "ended_eos": false,
+          "stopped_limit": true,
+          "length": 64,
+          "rep_ratio": 0.0,
+          "seconds": 6.982169800001429,
+          "text": "Once upon a time, there was a little boy named Timmy. Timmy loved to watch the other kids. He liked to play with the chicken played with his friends. He would go around.\nTom would bake tpath her. But one day when he heard a little bug to the monkey gemisspick it covered. They wished it was an ells! Max was excited and had a uniand the moral of the story is to give up. \nEventually, they couldn't dow "
+        }
+      ]
+    }
+  },
+  "examples": {
+    "greedy": [
+      {
+        "words": [
+          "kick",
+          "stamp",
+          "green"
+        ],
+        "text": "Once upon a time, there was a small dog named Max. Max loved to play with his toys and play with his toys and play with his toys and play with his friends. One day, Max was playing in the garden. He saw a big step and wanted to eat it, so he decided to play in the yard.\nMax was excited and wanted to play in the yard. He tried to run away. He tried to catch it, so he decided to play on the swing. He tried to catch it, so he decided to play in the yard, but it was ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "ride",
+          "smile",
+          "dependable"
+        ],
+        "text": "Once upon a time, there was a girl named Lily. She loved to play with her toys. One day, she went to the park with her mommy and daddy. She wanted to play in the kitchen. Lily was excited to play in the kitchen. Lily was excited to play in the kitchen. She asked her mom if she could play in the kitchen.\nHer mom said, \"Lily, you need to be careful when you need to be careful when you need to be careful when you need to be careful when you need to be careful ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "shoot",
+          "shoulder",
+          "wealthy"
+        ],
+        "text": "Once upon a time, there was a small girl named Lily. She loved to play with her toys. One day, she found a shiny box of toys in her room. She picked it up and put it in the box, Lily! Lily was very happy.\nLily wanted to help her toy box. She asked her mommy and told her to clean it too. Lily felt happy because she didn't have her toys with her toys. She learned that sometimes things can make her toys when things can make ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "unpack",
+          "pool",
+          "careful"
+        ],
+        "text": "Once upon a time, there was a small dog named Max. Max loved to play with his toys and eat new toys. One day, Max went to the park to play with his friends. He wanted to play in the yard, but Max was about his toy car to play with his friends. They played with his toys. They played together.\nOne day, Max saw a small ball and wanted to play on the swing. He tried to run away. Tom tried to catch it, so he tried to catch it, so he tried to catch ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "include",
+          "mystery",
+          "angry"
+        ],
+        "text": "Once upon a time, there was a girl named Lily. She loved to play with her toys and make her toys with her friends. One day, Lily went to the park to play with her toys. She wanted to play with. Lily was playing, she saw a small bird and wanted to play with the ball, but Lily wanted to help her friend and wanted to play with. Lily wanted to play with. Lily said, \"Lily, you how to play too!\" Her mommy said, \"Lily, don't want to play with you.\" From that day on, Lily ",
+        "eos": false,
+        "limit": true
+      }
+    ],
+    "sampling": [
+      {
+        "words": [
+          "kick",
+          "stamp",
+          "green"
+        ],
+        "text": "Once upon a time, there was a little girl named Jill. It was a sunny morning hairy green wind friends who lived in a big house admire white vesty, but Lucy wanted some key so she climbing and it a bit. Everyone was happy to play. One day, they found a tall st. The horse. Timmy was very happy and thanked the stilled the fe on the scalire on its brahands were rubbreaknisted",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "ride",
+          "smile",
+          "dependable"
+        ],
+        "text": "Once upon a time, there was a little girl named Jill. It was a sunny morning rolling his factoran apple in the forest. She admire white vesty, but Lucy wanted some key so she climbing and it up it. Everyone was happy to take care of it, so cold. \nToby felt happy that she had talked around herstairs to fire her toin hands were inside. She breaknisted",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "shoot",
+          "shoulder",
+          "wealthy"
+        ],
+        "text": "Once upon a time, there was a little girl named Jill. It was a mom with rolling and her head and friends who lived in a big house for the curtain. Firon long boats.\n \nkey named Really's friend, Timmy. Everyone was happy to play. One day, they found a tall green bus.\nSmix the ball in the talked with a nosy bear thought of a food.\nSammy hands were rubbreakaby next day, Mom and ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "unpack",
+          "pool",
+          "careful"
+        ],
+        "text": "Once upon a time, there was a little girl named Jill. It was a sunny morning roll, they would jump on the apple in the forest. \nOne day, Sam's mom were very flying off delicious shotions.\nTim went to get the dizza pretty girae to take care of it, so cold!\" \nToby asked him a big bird came into the hole. He said, \"They pretend made ire on that!\"\nEvery day, Jack's breakaby next day, Mom and ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "include",
+          "mystery",
+          "angry"
+        ],
+        "text": "Once upon a time, there was a little girl named Jill. It was a mom with rolling and her head and friends who lived in a big house for the animals were very happy to look delicious long day playing with her toys and book. One day, she enjoyed them.\nOne day, Lily's friends came into the skin in the air. Anna looked at the horse, \"Look, a big bird came into the hole!\" They screamed and hugged the mon Sammy hand. \"Jack?\"\n\"My kids. It's so ",
+        "eos": false,
+        "limit": true
+      }
+    ],
+    "beam": [
+      {
+        "words": [
+          "kick",
+          "stamp",
+          "green"
+        ],
+        "text": "One day, a little girl named Lily went to the park with her mommy and daddy. One day, Lily went to the park with her mom's house, Lily saw a man sitting on a bench. She picked it up and said, \"Lily, you help me find it!\" Her mom replied, \"Yes, please!\" Her mom replied, \"Yes, please!\" Her mom smiled and said, \"Of course, Lily!\" Her mom smiled and said, \"Of course, Lily!\" Her mom smiled and said, \"Of course, Lily!\" Her mom smiled and said, \"",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "ride",
+          "smile",
+          "dependable"
+        ],
+        "text": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, she went to the park with her mommy and daddy. One day, Lily went to the park with her mommy and her mom told her that her mom told her that Lily didn't have her toys. Lily didn't understand why she wanted her mommy. Her mom told her that Lily didn't understand why she wanted her mommy. Her mom told her that Lily didn't understand why she wanted her mommy. Her mom told her that ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "shoot",
+          "shoulder",
+          "wealthy"
+        ],
+        "text": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, she went to the park with her mommy and daddy. One day, Lily went to the park with her mommy and her mom told her that she could help her toys when her mom told her that she could help her toys when Lily didn't want to clean her toys when her mom asked her mommy and daddy. She told her that her mom told her that Lily didn't understand what happened. Lily felt bad and her mom told her that she could help her ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "unpack",
+          "pool",
+          "careful"
+        ],
+        "text": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, she went to the park with her mommy and daddy. One day, Lily went to the park with her mommy's mom asked her mommy if they could go to the store to buy some cookiespecially her toys. Lily said, \"Don't worry, Lily! Can I play with it?\" Her mom replied, \"Yes, please!\" Her mommy smiled and said, \"Of course, Lily! Let's play together.\" \nLily said, \"Thank you, Lily! ",
+        "eos": false,
+        "limit": true
+      },
+      {
+        "words": [
+          "include",
+          "mystery",
+          "angry"
+        ],
+        "text": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, she went to the park with her mommy and daddy. One day, Lily went to the park with her mommy's mom asked her mommy and daddy if they could go to the store to buy some cookiespecially they went to the store to buy some cookiespecially cookiespecially cookiespecially spially spially spially spi",
+        "eos": false,
+        "limit": true
+      }
+    ]
+  }
+}
