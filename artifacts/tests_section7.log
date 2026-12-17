@@ -1,0 +1,6 @@
+SFT: первый токен, EOS, сдвиг и attention-маска проверены
+SFT counts: {'train': (3417, 2470, 2267), 'validation': (37, 28, 27), 'test': (38, 26, 24)}
+SFT val loss: before=4.5915, after=4.2803
+ДО SFT: [{'request': 1, 'own_words': [], 'other_words': [], 'ended_eos': False, 'passed': False}, {'request': 2, 'own_words': [], 'other_words': [], 'ended_eos': False, 'passed': False}]
+ПОСЛЕ SFT: [{'request': 1, 'own_words': [], 'other_words': [], 'ended_eos': False, 'passed': False}, {'request': 2, 'own_words': ['bird'], 'other_words': [], 'ended_eos': False, 'passed': False}]
+tiny-overfit SFT: step=25, ok=True

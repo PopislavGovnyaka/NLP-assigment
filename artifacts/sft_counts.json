@@ -1,0 +1,17 @@
+{
+  "train": {
+    "before": 3417,
+    "after_words": 2470,
+    "after_length": 2267
+  },
+  "validation": {
+    "before": 37,
+    "after_words": 28,
+    "after_length": 27
+  },
+  "test": {
+    "before": 38,
+    "after_words": 26,
+    "after_length": 24
+  }
+}

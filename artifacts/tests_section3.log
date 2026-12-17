@@ -1,0 +1,10 @@
+test_parser_toy: OK
+test_no_summary_in_story: OK
+test_norm: OK
+test_paraphrase_not_detected: OK (ожидаемо — не ловится)
+test_no_leaks: OK
+test_story_id_unique: OK
+test_words_count: OK
+test_splits_cover_records: OK
+test_per_corpus_keeps_both: OK
+test_audit_consistent: OK
