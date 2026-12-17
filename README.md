@@ -26,10 +26,6 @@ tqdm==4.67.1
 submission/
   assignment.ipynb
   src/
-    byte_bpe.py
-    story_gpt.py
-    generation.py
-    data_utils.py
   requirements.txt
   README.md
   artifacts/
